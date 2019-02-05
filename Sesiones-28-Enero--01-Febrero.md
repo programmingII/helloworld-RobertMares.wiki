@@ -30,6 +30,7 @@ As the name suggests access modifiers in Java helps to restrict the scope of a c
 3.	Protected. The protected access modifier is specified using the keyword protected. The methods or data members declared as protected are accessible within same package or sub classes in different package.
 
 4.	Public. The public access modifier is specified using the keyword public. The public access modifier has the widest scope among all other access modifiers. Classes, methods or data members which are declared as public are accessible from every where in the program. There is no restriction on the scope of a public data members.
+
 https://www.geeksforgeeks.org/access-modifiers-java/ 
 
 Lambda expressions in Java.
